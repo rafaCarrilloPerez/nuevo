@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallamon</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+
+  <!-- Navbar simple -->
+  <nav class="navbar bg-light">
+    <div class="container">
+
+      <a class="navbar-brand" href="boostrap.html">Practica Boostrap</a>
+      <ul class="nav">
+
+        <li class="nav-item">
+          <a class="nav-link" href="boostrap.html">Inicio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="productos.html">productos</a>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a>
+
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <section class="hero text-center p-5 bg-light">
+    <h1>Gallamon</h1>
+    <p>venta de gallos a domicilio</p>
+    <a class="btn btn-primary" href="registro.html">comprar gallos</a>
+  </section>
+
+
+  <!-- Sección de Cards -->
+  <section class="container my-5">
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="gallo.jfif" class="card-img-top" alt="Producto 1">
+          <div class="card-body">
+            <h5 class="card-title">Gallo ayam cemani</h5>
+            <p class="card-text">La unica raza de gallos negra existente buena en estetica y en batalla.</p>
+            <a href="comprar1.html" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="camaron.jpg" class="card-img-top" alt="Producto 3">
+          <div class="card-body">
+            <h5 class="card-title">CAMARON(Solo 1 unidad)</h5>
+            <p class="card-text">Uno de los gallos mas legendarios entre la comunidad de los gallos de pelea el gran
+              CAMARON</p>
+            <a href="comprar3.html" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="español.jfif" class="card-img-top" alt="Producto 2">
+          <div class="card-body">
+            <h5 class="card-title">Combatiente Español</h5>
+            <p class="card-text">Un gallo con bravura y templanza perfecto para la pelea</p>
+            <a href="comprar2.html" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="bg-light text-center py-4 mt-5">
+    <div class="container">
+      <p>&copy; Gallamon.sl Ningun gallo a sido herido en nuestra empresa</p>
+      <ul class="list-inline">
+       <ul class="list-inline">
+      <li class="list-inline-item"><a href="contacto.html">Contacto</a></li>
+      <li class="list-inline-item"><a href="politica-privacidad.html">Política de Privacidad</a></li>
+      <li class="list-inline-item"><a href="aviso-legal.html">Aviso Legal</a></li>
+    </ul>
+  </div>
+  </footer>
+
+
+</body>
+
+</html>
